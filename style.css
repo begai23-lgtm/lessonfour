@@ -1,0 +1,30 @@
+h1 {
+  color: rgb(7, 7, 46);
+
+  text-align: center;
+}
+
+h2 {
+  color: rgb(7, 7, 46);
+
+  text-align: center;
+}
+
+a {
+  color: rgb(165, 54, 54);
+  text-align: center;
+}
+
+body {
+  background-color: rgb(45, 104, 156);
+}
+
+button{
+    color: rgb(13, 33, 65);
+    width: 300px;
+    
+}
+
+h3{
+    text-align: center;
+}
